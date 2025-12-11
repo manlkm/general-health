@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jboss-deployment-structure>
+    <!-- Minimal deployment structure - only add modules if specifically needed -->
+    <deployment>
+        <!-- Most Jakarta EE APIs are available by default in WildFly -->
+        <!-- Only uncomment dependencies if you encounter ClassNotFoundException -->
+        <!--
+        <dependencies>
+            <module name="com.healthcheck.config" optional="true" />
+        </dependencies>
+        -->
+    </deployment>
+</jboss-deployment-structure>

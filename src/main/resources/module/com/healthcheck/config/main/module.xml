@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module xmlns="urn:jboss:module:1.9" name="com.healthcheck.config">
+    <resources>
+        <resource-root path="health-check-config.jar"/>
+    </resources>
+    
+    <dependencies>
+        <!-- No dependencies needed for configuration module -->
+    </dependencies>
+</module>
